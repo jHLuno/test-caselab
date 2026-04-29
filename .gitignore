@@ -37,3 +37,6 @@ yarn-error.log*
 
 # Vercel
 .vercel
+
+# Separate Python source bundle (kept locally, not part of this repo)
+/case-lab-source/
