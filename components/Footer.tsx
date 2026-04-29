@@ -1,16 +1,16 @@
 const navLinks = [
   { label: "Home", href: "#" },
-  { label: "Solutions", href: "#solutions" },
-  { label: "Tech", href: "#tech" },
-  { label: "Industries", href: "#industries" },
-  { label: "Company", href: "#company" },
+  { label: "Method", href: "#tech" },
+  { label: "Services", href: "#solutions" },
+  { label: "Sectors", href: "#industries" },
+  { label: "About", href: "#company" },
   { label: "Contact", href: "#contact" },
 ];
 
 const subLinks = [
-  { label: "Manifesto", href: "#" },
-  { label: "Careers", href: "#" },
-  { label: "Whitepapers", href: "#" },
+  { label: "Cases", href: "#" },
+  { label: "Notes", href: "#" },
+  { label: "Press", href: "#" },
 ];
 
 export default function Footer() {
@@ -72,6 +72,33 @@ export default function Footer() {
           </span>
         </div>
 
+        {/* Contact block */}
+        <div className="mt-12 grid gap-8 text-sm text-gray-400 md:grid-cols-3">
+          <div>
+            <p className="font-mono text-xs uppercase tracking-widest text-gray-500">
+              Contact
+            </p>
+            <a
+              href="mailto:hello@caselab.kz"
+              className="mt-2 block text-white hover:underline"
+            >
+              hello@caselab.kz
+            </a>
+          </div>
+          <div>
+            <p className="font-mono text-xs uppercase tracking-widest text-gray-500">
+              Office
+            </p>
+            <p className="mt-2 text-white">Almaty, Kazakhstan</p>
+          </div>
+          <div>
+            <p className="font-mono text-xs uppercase tracking-widest text-gray-500">
+              Founded
+            </p>
+            <p className="mt-2 text-white">2024</p>
+          </div>
+        </div>
+
         {/* Nav links */}
         <div className="mt-12 flex flex-wrap gap-6">
           {navLinks.map((l) => (
@@ -104,9 +131,7 @@ export default function Footer() {
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-4 md:flex-row md:items-center">
           <div>
             <p className="text-sm font-semibold text-white">
-              Engineer
-              <br />
-              Without Limits<sup>&trade;</sup>
+              Diagnose. Decide. Grow.<sup>&trade;</sup>
             </p>
             <p className="mt-1 text-xs text-gray-500">
               &copy;{new Date().getFullYear()} Case Lab. All rights reserved.
@@ -120,13 +145,13 @@ export default function Footer() {
                 href="#"
                 className="font-mono text-xs uppercase tracking-widest text-gray-500 hover:text-gray-300"
               >
-                Terms of Use
+                Terms
               </a>
               <a
                 href="#"
                 className="font-mono text-xs uppercase tracking-widest text-gray-500 hover:text-gray-300"
               >
-                Privacy Policy
+                Privacy
               </a>
             </div>
 

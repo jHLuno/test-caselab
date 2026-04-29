@@ -12,7 +12,7 @@ export default function VideoSection() {
           </svg>
         </span>
         <span className="font-mono text-xs uppercase tracking-widest text-gray-400 group-hover:text-white">
-          Watch Our Story (2:35)
+          Inside a Diagnostic Session (2:35)
         </span>
       </button>
     </section>

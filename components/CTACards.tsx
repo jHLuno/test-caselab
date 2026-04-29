@@ -1,11 +1,13 @@
 const cards = [
   {
-    label: "Manifesto",
-    image: "https://picsum.photos/seed/manifesto/960/640",
+    label: "The Method",
+    image: "https://picsum.photos/seed/cl-method/960/640",
+    href: "#tech",
   },
   {
-    label: "Industries",
-    image: "https://picsum.photos/seed/industries/960/640",
+    label: "Book a Diagnostic",
+    image: "https://picsum.photos/seed/cl-book/960/640",
+    href: "#contact",
   },
 ];
 
@@ -16,7 +18,7 @@ export default function CTACards() {
         {cards.map((c) => (
           <a
             key={c.label}
-            href="#"
+            href={c.href}
             className="group relative aspect-[3/2] overflow-hidden rounded-xl"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}

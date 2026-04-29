@@ -3,10 +3,10 @@
 import { useState } from "react";
 
 const links = [
-  { label: "Solutions", href: "#solutions" },
-  { label: "Tech", href: "#tech" },
-  { label: "Industries", href: "#industries" },
-  { label: "Company", href: "#company" },
+  { label: "Method", href: "#tech" },
+  { label: "Services", href: "#solutions" },
+  { label: "Sectors", href: "#industries" },
+  { label: "About", href: "#company" },
 ];
 
 export default function Nav() {
@@ -34,7 +34,7 @@ export default function Nav() {
             href="#contact"
             className="rounded-full bg-white px-5 py-2 text-sm font-semibold text-dark transition-colors hover:bg-gray-300"
           >
-            Get in Touch
+            Book a Diagnostic
           </a>
         </div>
 
@@ -65,7 +65,7 @@ export default function Nav() {
             onClick={() => setOpen(false)}
             className="rounded-full bg-white px-6 py-3 text-base font-semibold text-dark"
           >
-            Get in Touch
+            Book a Diagnostic
           </a>
         </div>
       )}

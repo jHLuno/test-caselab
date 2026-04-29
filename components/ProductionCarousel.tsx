@@ -1,20 +1,21 @@
 "use client";
 
 const steps = [
-  { num: "01", label: "End-to-End Digital Thread", seed: "digital" },
-  { num: "02", label: "Material Preparation & Storage", seed: "material" },
-  { num: "03", label: "Tooling Production", seed: "tooling" },
-  { num: "04", label: "Advanced Tape Laying", seed: "tape" },
-  { num: "05", label: "Curing & Forming", seed: "curing" },
-  { num: "06", label: "Inspection & QA", seed: "inspection" },
-  { num: "07", label: "Finishing & Painting", seed: "painting" },
+  { num: "01", label: "Pre-read & Business Framing", seed: "framing" },
+  { num: "02", label: "Two-Hour Diagnostic Session", seed: "session" },
+  { num: "03", label: "Pain & Growth-Point Mapping", seed: "mapping" },
+  { num: "04", label: "Hypotheses & Priorities", seed: "hypotheses" },
+  { num: "05", label: "Working Brief Delivered", seed: "brief" },
+  { num: "06", label: "Strategy Track (Optional)", seed: "strategy" },
+  { num: "07", label: "Research & Expert Deployment", seed: "experts" },
 ];
 
 export default function ProductionCarousel() {
   return (
     <section className="bg-dark px-6 py-24 lg:px-12">
       <h2 className="mx-auto mb-16 max-w-6xl text-3xl font-bold md:text-5xl">
-        End-to-end <em className="not-italic text-gray-400">production</em>
+        How an engagement{" "}
+        <em className="not-italic text-gray-400">runs.</em>
       </h2>
 
       <div className="scrollbar-hide flex gap-6 overflow-x-auto pb-4">

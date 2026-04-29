@@ -1,18 +1,18 @@
 const clientBenefits = [
   {
-    title: "No CapEx.",
+    title: "Start small, decide later.",
     description:
-      "Scale without upfront investment. We own the system. You receive the output.",
+      "A single Diagnostic is a complete deliverable on its own. No long-term retainer, no commitment to anything until the brief is on the table.",
   },
   {
-    title: "Fully integrated system.",
+    title: "Senior-led, every hour.",
     description:
-      "Software, machines, and production under one roof. No vendors. No handoffs. No risk.",
+      "The same senior consultants who run the Diagnostic stay attached through any follow-on track. No silent handoff to a junior team.",
   },
   {
-    title: "Scalable from day one.",
+    title: "Pay for the work that ships.",
     description:
-      "Expands from prototype to full scale production, rapidly and without limits.",
+      "Project-scoped pricing tied to specific outputs &mdash; not month-after-month retainer drift while strategy gets &ldquo;refined&rdquo;.",
   },
 ];
 
@@ -21,38 +21,44 @@ export default function BusinessModel() {
     <section className="bg-dark px-6 py-24 lg:px-12" id="company">
       <div className="mx-auto max-w-6xl">
         <p className="mb-4 font-mono text-xs uppercase tracking-widest text-gray-500">
-          Business model
+          Engagement model
         </p>
         <h2 className="mb-16 max-w-xl text-3xl font-bold leading-tight md:text-5xl">
-          We don&rsquo;t sell machines.
+          Diagnostic first.
           <br />
-          We unlock a new way to build.
+          Everything else is optional.
         </h2>
 
         <div className="grid gap-16 lg:grid-cols-2">
           {/* Left: description */}
           <div className="space-y-4 text-sm leading-relaxed text-gray-400 md:text-base">
             <p>
-              Our proprietary system unites design software, materials
-              engineering, and automated production into one integrated process.
+              Most engagements with Case Lab open the same way: a structured
+              two-hour Diagnostic with the management team, followed a few days
+              later by a written brief covering pains, growth points,
+              hypotheses, and priorities.
             </p>
             <p>
-              It is tailored to the needs of each customer. We can supply
-              preforms or finished parts and can set up production lines near our
-              clients for high-volume output.
+              From there, anything else &mdash; strategy work, brand and
+              positioning, quantitative or qualitative research, expert-network
+              deployments &mdash; is opt-in, scoped to the brief, and priced per
+              project. We&rsquo;d rather earn each next step than auto-renew it.
             </p>
           </div>
 
           {/* Right: client benefits */}
           <div>
             <p className="mb-6 text-sm font-semibold text-white">
-              For our clients, this means:
+              What that means in practice:
             </p>
             <div className="space-y-6">
               {clientBenefits.map((b) => (
                 <div key={b.title}>
                   <h4 className="font-semibold text-white">{b.title}</h4>
-                  <p className="mt-1 text-sm text-gray-400">{b.description}</p>
+                  <p
+                    className="mt-1 text-sm text-gray-400"
+                    dangerouslySetInnerHTML={{ __html: b.description }}
+                  />
                 </div>
               ))}
             </div>

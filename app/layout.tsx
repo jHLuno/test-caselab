@@ -8,9 +8,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Case Lab — Engineer Without Limits",
+  title: "Case Lab — Diagnose. Decide. Grow.",
   description:
-    "Structural template site for Case Lab, built with Next.js, Tailwind CSS, and TypeScript.",
+    "Applied marketing for owners and CMOs. A two-hour business diagnostic, a working brief, and an expert network on call. Almaty, Kazakhstan.",
 };
 
 export default function RootLayout({

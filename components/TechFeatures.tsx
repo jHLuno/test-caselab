@@ -30,9 +30,9 @@ const features = [
         />
       </svg>
     ),
-    title: "Steered composites",
+    title: "Structured questions",
     description:
-      "The only process that steers fibers freely, unlocking designs no one else can make.",
+      "Every Diagnostic walks the same map: context, pains, growth points, hypotheses. Comparable across businesses, tailored in delivery.",
   },
   {
     icon: (
@@ -50,29 +50,9 @@ const features = [
         />
       </svg>
     ),
-    title: "Lighter structures",
+    title: "Expert network on call",
     description:
-      "Up to 65% weight savings with equal or higher strength compared to traditional methods.",
-  },
-  {
-    icon: (
-      <svg
-        className="h-8 w-8 text-gray-700"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth={1.5}
-        viewBox="0 0 24 24"
-      >
-        <path
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"
-        />
-      </svg>
-    ),
-    title: "Faster production",
-    description:
-      "Automated high-rate production that delivers parts at speeds traditional methods cannot match.",
+      "Researchers, analysts, copywriters, brand strategists &mdash; pre-vetted, deployed by project. You get the bench without paying to keep it warm.",
   },
 ];
 
@@ -81,15 +61,15 @@ export default function TechFeatures() {
     <section className="bg-light px-6 py-32 text-gray-700 lg:px-12" id="tech">
       <div className="mx-auto max-w-6xl">
         <h2 className="mb-16 text-center text-3xl font-bold md:text-5xl">
-          Unlocking radically more{" "}
-          <em className="not-italic text-gray-500">efficient structures.</em>
+          Built around a single, repeatable{" "}
+          <em className="not-italic text-gray-500">method.</em>
         </h2>
 
         <div className="grid gap-6 md:grid-cols-3">
           {/* First card is dark */}
           <div className="flex flex-col justify-between rounded-xl bg-dark-card p-8 text-white">
             <div>
-              <h3 className="text-lg font-bold">A new way to Build</h3>
+              <h3 className="text-lg font-bold">The Diagnostic Method</h3>
               <p className="mt-2 text-sm text-gray-400">
                 What sets Case Lab apart
               </p>
@@ -98,22 +78,20 @@ export default function TechFeatures() {
               href="#solutions"
               className="mt-8 text-sm font-medium text-white hover:underline"
             >
-              Learn more &rarr;
+              See how it runs &rarr;
             </a>
           </div>
 
-          {features.slice(0, 2).map((f) => (
-            <div
-              key={f.title}
-              className="rounded-xl bg-light-card p-8"
-            >
+          {features.map((f) => (
+            <div key={f.title} className="rounded-xl bg-light-card p-8">
               <div className="mb-6">{f.icon}</div>
               <h3 className="mb-2 text-lg font-bold text-gray-700">
                 {f.title}
               </h3>
-              <p className="text-sm leading-relaxed text-gray-500">
-                {f.description}
-              </p>
+              <p
+                className="text-sm leading-relaxed text-gray-500"
+                dangerouslySetInnerHTML={{ __html: f.description }}
+              />
             </div>
           ))}
         </div>

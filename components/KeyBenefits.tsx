@@ -1,18 +1,18 @@
 const benefits = [
   {
-    title: "Faster timelines",
+    title: "Senior people, every session",
     description:
-      "10x faster production via streamlined workflows, only possible with our proprietary process.",
+      "You sit with senior consultants the whole way. No translation layer between the room where decisions get made and the room where work gets done.",
   },
   {
-    title: "Scale-as-you-go",
+    title: "A working brief, not a deck",
     description:
-      "With automation, no defects, no delays, no excuses. Scale from prototype to full production.",
+      "The Diagnostic ends with a structured brief your team can actually use the next day. We optimise for documents that get re-opened, not slides that get archived.",
   },
   {
-    title: "Zero waste design",
+    title: "An expert bench on call",
     description:
-      "Optimized material usage and fiber placement that eliminates excess and maximizes performance.",
+      "Researchers, analysts, copywriters, brand strategists &mdash; vetted ahead of time and deployed only when the brief calls for them. You pay for the work, not the retainer.",
   },
 ];
 

@@ -1,9 +1,24 @@
 const rows = [
-  { others: "Costly, fragmented supply chains", ours: "Unified production system" },
-  { others: "Slow, limited throughput", ours: "Automated high-rate production" },
-  { others: "Unreliable scaling", ours: "Scalable from day one" },
-  { others: "Quality inconsistencies", ours: "Zero-defect output" },
-  { others: "Multiple vendor handoffs", ours: "Single integrated process" },
+  {
+    others: "Weeks of onboarding before any insight",
+    ours: "First insights inside the same session",
+  },
+  {
+    others: "Off-the-shelf frameworks applied to your business",
+    ours: "Frameworks built around the business in front of us",
+  },
+  {
+    others: "Junior team behind the senior pitch",
+    ours: "Senior consultants in the room, every hour",
+  },
+  {
+    others: "Slide deck deliverable",
+    ours: "Working brief teams actually re-open",
+  },
+  {
+    others: "Retainer that keeps billing whether work ships or not",
+    ours: "Project-scoped pricing tied to outputs",
+  },
 ];
 
 export default function ComparisonTable() {
@@ -13,12 +28,12 @@ export default function ComparisonTable() {
         {/* Headers */}
         <div className="border-b border-gray-500 bg-dark-alt px-6 py-4">
           <span className="font-mono text-xs uppercase tracking-widest text-gray-400">
-            Others
+            Most agencies
           </span>
         </div>
         <div className="border-b border-amber bg-dark-alt px-6 py-4">
           <span className="font-mono text-xs uppercase tracking-widest text-amber">
-            The Case Lab Way
+            The Case Lab approach
           </span>
         </div>
 

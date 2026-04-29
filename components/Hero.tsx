@@ -5,22 +5,25 @@ export default function Hero() {
       <div
         className="absolute inset-0 bg-cover bg-center opacity-30"
         style={{
-          backgroundImage: "url('https://picsum.photos/seed/hero/1920/1080')",
+          backgroundImage: "url('https://picsum.photos/seed/caselab-hero/1920/1080')",
         }}
       />
 
       <div className="relative z-10 max-w-2xl">
+        <p className="mb-6 font-mono text-xs uppercase tracking-widest text-gray-400">
+          Case Lab Diagnostics &middot; Almaty
+        </p>
         <h1 className="text-4xl font-bold leading-tight tracking-tight md:text-6xl lg:text-7xl">
-          Engineer Without{" "}
-          <em className="not-italic text-gray-400">Limits</em>
-          <sup className="text-lg">&#8482;</sup>
+          Diagnose. Decide.{" "}
+          <em className="not-italic text-gray-400">Grow.</em>
         </h1>
       </div>
 
       <div className="relative z-10 mt-8 max-w-md lg:mt-0">
         <p className="text-base leading-relaxed text-gray-400 md:text-lg">
-          Pioneering advanced manufacturing solutions — from structural design
-          to finished production parts — in a single integrated system.
+          Applied marketing for owners and CMOs. A two-hour business deep-dive,
+          a working brief, and a curated expert network on call &mdash; instead of
+          a slide deck no one opens.
         </p>
       </div>
 
